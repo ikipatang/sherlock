@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BoardGameGeek
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -16,6 +18,7 @@ Hubski
 Instapaper
 Linktree
 LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -23,7 +26,6 @@ Rarible
 Realmeye
 Reddit
 ReverbNation
-RocketTube
 Scribd
 Shelf
 SlideShare
