@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -15,7 +16,6 @@ Hubski
 Instapaper
 Linktree
 LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -28,7 +28,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 TryHackMe
 Velomania
@@ -38,10 +37,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
-igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
