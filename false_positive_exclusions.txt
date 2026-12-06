@@ -1,9 +1,11 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
+Carbonmade
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -16,10 +18,10 @@ Hubski
 Instapaper
 Linktree
 LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -29,6 +31,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -37,9 +40,10 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
+igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
