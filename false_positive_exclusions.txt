@@ -3,6 +3,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -16,7 +18,7 @@ Hubski
 Instapaper
 Linktree
 LushStories
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
@@ -45,4 +47,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
