@@ -3,8 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -31,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
